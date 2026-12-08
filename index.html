@@ -75,22 +75,23 @@
   <main>
     <h1>Pol&iacute;tica de Privacidad de Simplify POS</h1>
     <div class="meta">
-      <strong>&Uacute;ltima actualizaci&oacute;n:</strong> 28 de noviembre de 2026<br />
+      <strong>&Uacute;ltima actualizaci&oacute;n:</strong> 7 de diciembre de 2026<br />
       <strong>Aplicaci&oacute;n:</strong> Colmado RD Live / Simplify POS (<code>com.catalogord.colmado</code>)<br />
-      <strong>Responsable:</strong> Nelson L Lara &bull; Correo: <a href="mailto:nelsonluislara9@gmail.com">nelsonluislara9@gmail.com</a> &bull; Tel/WhatsApp: <a href="https://wa.me/18096080718">809-608-0718</a>
+      <strong>Responsable:</strong> Nelson Luis Lara Ram&iacute;rez (Simplify Solutions) &bull; Correo: <a href="mailto:nelsonluislara9@gmail.com">nelsonluislara9@gmail.com</a> &bull; Tel/WhatsApp: <a href="https://wa.me/18096080718">809-608-0718</a>
     </div>
 
     <p>
-      Esta Pol&iacute;tica de Privacidad describe c&oacute;mo <strong>Simplify POS</strong> recopila, utiliza, protege y gestiona la informaci&oacute;n de los comercios y usuarios que utilizan la aplicaci&oacute;n m&oacute;vil de punto de venta (POS), control de fiados, cuadre diario y abastecimiento comercial B2B.
+      Esta Pol&iacute;tica de Privacidad describe c&oacute;mo <strong>Simplify POS</strong> recopila, utiliza, protege y gestiona la informaci&oacute;n de los comercios y usuarios que utilizan la aplicaci&oacute;n m&oacute;vil de punto de venta (POS), control de inventario y costos, libreta de fiados, cuadre diario y abastecimiento comercial B2B.
     </p>
 
     <h2>1. Datos Recopilados y Finalidad</h2>
     <p>Para operar las funciones comerciales, de sincronizaci&oacute;n y seguridad de la cuenta, la aplicaci&oacute;n puede procesar:</p>
     <ul>
-      <li><strong>Informaci&oacute;n del comercio y terminal:</strong> Nombre comercial, zona geogr&aacute;fica, RNC y raz&oacute;n social (solo si el comercio habilita facturaci&oacute;n electr&oacute;nica), identificadores &uacute;nicos t&eacute;cnicos (<code>store_uuid</code>, <code>terminal_uuid</code>) y modelo del dispositivo para control de terminales autorizadas y prevenci&oacute;n de acceso no autorizado.</li>
+      <li><strong>Informaci&oacute;n del comercio y terminal:</strong> Nombre comercial, zona geogr&aacute;fica, correo o tel&eacute;fono de contacto opcional, RNC y raz&oacute;n social (solo si el comercio habilita facturaci&oacute;n electr&oacute;nica), identificadores &uacute;nicos t&eacute;cnicos (<code>store_uuid</code>, <code>terminal_uuid</code>) y modelo del dispositivo para control de terminales autorizadas y asistencia t&eacute;cnica.</li>
+      <li><strong>Identificadores hash del dispositivo e integridad anti-fraude:</strong> Para validar licencias, prevenir clonaci&oacute;n y proteger la cuenta contra accesos o manipulaciones no autorizadas, la aplicaci&oacute;n calcula localmente un hash criptogr&aacute;fico irreversible (<code>SHA-256</code>) del <code>ANDROID_ID</code> y del identificador Widevine (cuando est&aacute; disponible), y verifica la integridad de la app mediante <strong>Google Play Integrity API</strong> junto con diagn&oacute;sticos t&eacute;cnicos de seguridad. No recopilamos identificadores publicitarios (<code>AAID</code>) ni n&uacute;meros IMEI.</li>
       <li><strong>Datos de entregas B2B (M&oacute;dulo Suplir):</strong> Nombre de quien recibe pedidos, n&uacute;mero de WhatsApp o tel&eacute;fono de contacto, direcci&oacute;n de referencia, horario de recepci&oacute;n y, de forma opcional, fotograf&iacute;a de la fachada del comercio.</li>
-      <li><strong>Actividad comercial:</strong> Cat&aacute;logo de productos, reportes de precios comunitarios, &oacute;rdenes de abastecimiento enviadas a distribuidores y registros de ventas sincronizados cuando el comercio activa la sincronizaci&oacute;n en la nube.</li>
-      <li><strong>Cuentas de clientes locales (Fiado):</strong> Los nombres, apodos, tel&eacute;fonos y saldos de clientes anotados en la secci&oacute;n <em>Fiado</em> se almacenan localmente en la base de datos cifrada del dispositivo.</li>
+      <li><strong>Actividad comercial:</strong> Cat&aacute;logo de productos, reportes de precios comunitarios, &oacute;rdenes de abastecimiento enviadas a distribuidores y registros de ventas sincronizados cuando el comercio activa la sincronizaci&oacute;n o facturaci&oacute;n en la nube.</li>
+      <li><strong>Cuentas de clientes locales (Fiado):</strong> Los nombres, apodos, tel&eacute;fonos y saldos anotados en la secci&oacute;n <em>Fiado</em> constituyen un registro contable interno privado entre el comercio y sus clientes habituales (la app no otorga pr&eacute;stamos ni realiza intermediaci&oacute;n financiera) y se almacenan localmente en la base de datos cifrada del dispositivo.</li>
     </ul>
 
     <h2>2. Uso de C&aacute;mara y Lectura de C&oacute;digos de Barras</h2>
@@ -103,30 +104,30 @@
       Los permisos de ubicaci&oacute;n precisa y aproximada (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) son <strong>estrictamente opcionales</strong> y solo se solicitan dentro del m&oacute;dulo <em>Suplir</em> cuando el usuario pulsa expl&iacute;citamente el bot&oacute;n <em>&ldquo;Capturar GPS&rdquo;</em>. Las coordenadas se utilizan exclusivamente para compartir la ubicaci&oacute;n del establecimiento con los distribuidores a los que el comercio env&iacute;e pedidos, facilitando el despacho de mercanc&iacute;a. <strong>No rastreamos la ubicaci&oacute;n en segundo plano.</strong>
     </p>
 
-    <h2>4. Bluetooth e Impresoras T&eacute;rmicas</h2>
+    <h2>4. Bluetooth, Impresoras y Notificaciones</h2>
     <p>
-      Los permisos de Bluetooth se utilizan exclusivamente para descubrir y conectarse con impresoras t&eacute;rmicas ESC/POS emparejadas para imprimir tickets de venta y reportes. La aplicaci&oacute;n declara <code>neverForLocation</code> para el escaneo Bluetooth y no utiliza se&ntilde;ales Bluetooth para inferir la ubicaci&oacute;n del usuario.
+      Los permisos de Bluetooth se utilizan exclusivamente para descubrir y conectarse con impresoras t&eacute;rmicas ESC/POS emparejadas para imprimir tickets de venta y reportes. La aplicaci&oacute;n declara <code>neverForLocation</code> para el escaneo Bluetooth y no utiliza se&ntilde;ales Bluetooth para inferir la ubicaci&oacute;n del usuario. El permiso opcional de notificaciones (<code>POST_NOTIFICATIONS</code>) se solicita &uacute;nicamente tras completar la activaci&oacute;n inicial para avisos operativos de sincronizaci&oacute;n o pedidos.
     </p>
 
     <h2>5. Seguridad y Almacenamiento de la Informaci&oacute;n</h2>
     <ul>
-      <li><strong>Cifrado local:</strong> La base de datos local del comercio est&aacute; protegida mediante cifrado SQLCipher y las credenciales de terminal se resguardan cifradas en el dispositivo.</li>
-      <li><strong>Cifrado en tr&aacute;nsito:</strong> Toda comunicaci&oacute;n con los servidores de la plataforma se realiza exclusivamente mediante HTTPS/TLS con verificaci&oacute;n de certificados.</li>
-      <li><strong>No venta de datos:</strong> No vendemos ni alquilamos datos personales a terceros. La informaci&oacute;n de pedidos y entregas B2B se comparte &uacute;nicamente con los distribuidores seleccionados por el propio comercio para completar sus &oacute;rdenes.</li>
+      <li><strong>Cifrado local:</strong> La base de datos local del comercio est&aacute; protegida mediante cifrado SQLCipher, las credenciales y el PIN de propietario se resguardan mediante Android Keystore y derivaci&oacute;n criptogr&aacute;fica PBKDF2, y las copias de respaldo manuales (<code>.crdbak</code>) se exportan cifradas bajo control directo del usuario.</li>
+      <li><strong>Cifrado en tr&aacute;nsito y autenticaci&oacute;n:</strong> Toda comunicaci&oacute;n con los servidores de la plataforma se realiza exclusivamente mediante HTTPS/TLS con verificaci&oacute;n de certificados y tokens &uacute;nicos por terminal.</li>
+      <li><strong>No venta de datos ni rastreo publicitario:</strong> No vendemos, alquilamos ni compartimos datos personales con terceros para publicidad ni perfilado comercial. La informaci&oacute;n de pedidos y entregas B2B se comparte &uacute;nicamente con los distribuidores seleccionados por el propio comercio para completar sus &oacute;rdenes.</li>
     </ul>
 
     <h2 id="eliminacion">6. Eliminaci&oacute;n de Cuenta y Datos</h2>
     <div class="box">
       <p style="margin-top: 0;">
-        Puedes gestionar y solicitar la eliminaci&oacute;n de tu cuenta y datos asociados en cualquier momento mediante cualquiera de estas dos v&iacute;as:
+        Puedes solicitar la eliminaci&oacute;n de tu cuenta y datos asociados en cualquier momento mediante cualquiera de estas dos v&iacute;as:
       </p>
       <ul style="margin-bottom: 0;">
-        <li><strong>Desde la aplicaci&oacute;n:</strong> Ve a <em>Ajustes &rarr; Privacidad y Datos &rarr; Solicitar eliminaci&oacute;n de cuenta y datos</em> (tambi&eacute;n puedes desvincular la terminal de forma inmediata desde <em>Ajustes &rarr; Activaci&oacute;n y Seguridad &rarr; Desvincular</em>).</li>
-        <li><strong>Sin abrir la aplicaci&oacute;n (V&iacute;a Web / Soporte Directo):</strong> Env&iacute;a un correo a <a href="mailto:nelsonluislara9@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20Simplify%20POS">nelsonluislara9@gmail.com</a> o escr&iacute;benos por WhatsApp al <a href="https://wa.me/18096080718">809-608-0718</a> indicando el nombre de tu comercio y tu identificador <code>store_uuid</code>.</li>
+        <li><strong>Directamente dentro de la aplicaci&oacute;n (sin mensajer&iacute;a externa):</strong> Ve a <em>Ajustes &rarr; Privacidad y Datos &rarr; Solicitar eliminaci&oacute;n de cuenta y datos</em>, ingresa opcionalmente tu correo de confirmaci&oacute;n o motivo y pulsa <strong>Confirmar eliminaci&oacute;n</strong>. El sistema registrar&aacute; la solicitud autenticada, desvincular&aacute; de inmediato tu terminal y te mostrar&aacute; un c&oacute;digo de seguimiento (por ejemplo, <code>DEL-XXXXXXXX</code>).</li>
+        <li><strong>Sin abrir la aplicaci&oacute;n (V&iacute;a Web / Correo / Soporte Directo):</strong> Env&iacute;a un correo a <a href="mailto:nelsonluislara9@gmail.com?subject=Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta%20Simplify%20POS">nelsonluislara9@gmail.com</a> o escr&iacute;benos por WhatsApp al <a href="https://wa.me/18096080718">809-608-0718</a> indicando el nombre de tu comercio, el correo registrado o tu identificador <code>store_uuid</code>.</li>
       </ul>
     </div>
     <p>
-      Al procesar la solicitud en un plazo m&aacute;ximo de 7 d&iacute;as h&aacute;biles, eliminaremos o anonimizaremos de forma permanente el perfil comercial, datos de contacto de entregas, coordenadas GPS, fotograf&iacute;as subidas y tokens de acceso de la terminal. En caso de que el comercio haya emitido comprobantes fiscales electr&oacute;nicos (e-CF) ante la DGII, los registros estrictamente tributarios podr&aacute;n conservarse &uacute;nicamente durante el plazo exigido por la legislaci&oacute;n fiscal vigente.
+      Al procesar la solicitud en un plazo m&aacute;ximo de 7 d&iacute;as h&aacute;biles, eliminaremos o anonimizaremos de forma permanente el perfil comercial en servidor, datos de contacto de entregas, coordenadas GPS, fotograf&iacute;as subidas y tokens de acceso de la terminal. Los datos almacenados exclusivamente en tu dispositivo (como inventario, libreta de fiados y ventas locales) permanecen bajo tu control y se eliminan de inmediato al borrar los datos de la app o desinstalarla. En caso de que el comercio haya emitido comprobantes fiscales electr&oacute;nicos (e-CF) ante la DGII, los registros estrictamente tributarios se conservar&aacute;n &uacute;nicamente durante el plazo exigido por la legislaci&oacute;n fiscal de la Rep&uacute;blica Dominicana.
     </p>
 
     <h2>7. P&uacute;blico Objetivo</h2>
@@ -136,16 +137,16 @@
 
     <h2>8. Contacto y Soporte</h2>
     <p>
-      Si tienes preguntas sobre esta Pol&iacute;tica de Privacidad, problemas para iniciar sesi&oacute;n, estado de tu cuenta o asistencia t&eacute;cnica, comun&iacute;cate con nosotros:
+      Si tienes preguntas sobre esta Pol&iacute;tica de Privacidad, bloqueo o revisi&oacute;n de integridad de dispositivo, problemas para iniciar sesi&oacute;n o asistencia t&eacute;cnica, comun&iacute;cate con nosotros:
     </p>
     <ul>
-      <li><strong>Responsable:</strong> Nelson L Lara</li>
+      <li><strong>Responsable:</strong> Nelson Luis Lara Ram&iacute;rez (Simplify Solutions / Simplify POS)</li>
       <li><strong>Correo electr&oacute;nico:</strong> <a href="mailto:nelsonluislara9@gmail.com">nelsonluislara9@gmail.com</a></li>
       <li><strong>Tel&eacute;fono / WhatsApp Soporte:</strong> <a href="https://wa.me/18096080718">809-608-0718</a></li>
     </ul>
 
     <footer>
-      &copy; 2026 Simplify POS / Colmado RD Live &mdash; Nelson L Lara. Todos los derechos reservados.
+      &copy; 2026 Simplify POS / Colmado RD Live &mdash; Nelson Luis Lara Ram&iacute;rez. Todos los derechos reservados.
     </footer>
   </main>
 </body>
